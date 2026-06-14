@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: cadetblue;
+}
+h1{
+    text-align: center;
+    margin-top: 30px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    margin:10px auto;
+height:80vh;
+    background-color: #5aa3a3;
+    width:500px;
+    gap: 400px;
+    border:10px inset rgb(18, 18, 20);
+    border-radius: 15px;
+    margin-top: 30px;
+
+    
+}
+#clearTasksButton, #addTaskButton, #taskInput{
+    margin-top: 20px;
+    padding:10px;
+    background-color:rgb(140, 140, 150);
+    color: rgb(32, 32, 34);
+    font-size: 15px;
+    font-weight:600 ;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    border: rgb(29, 29, 37)  4px solid;
+}
